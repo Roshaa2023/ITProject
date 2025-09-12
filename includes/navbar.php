@@ -18,7 +18,7 @@
                     <a href="index.php?page=team" class="dropdown-item">Bizim Heyət</a>
                     <a href="index.php?page=working_hours" class="dropdown-item">İş saatları</a>
                     <a href="index.php?page=testimonial" class="dropdown-item">Şəhadətnamə</a>
-                    <a href="404.php" class="dropdown-item">404 Page</a>
+                    <a href="index.php?page=404.php" class="dropdown-item">404 Page</a>
                 </div>
             </div>
             <a href="index.php?page=contact" class="nav-item nav-link">Əlaqə</a>

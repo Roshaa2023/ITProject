@@ -47,6 +47,8 @@ if (file_exists($file)){
 }else{
     include 'pages/errors/404.php';
 }
+
+
     include 'includes/footer.php';
 ?>
 
