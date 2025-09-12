@@ -14,7 +14,7 @@
             </div>
             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                 <p class="d-inline-block bg-secondary text-primary py-1 px-4">Haqqımda</p>
-                <h1>Mənim adım Rəşad İTProject şirkətinin qurucusu və rəhbəriyəm, illərdir bizneslərin internetdə daha güclü görünməsi üçün web həllər hazırlayıram.
+                <h1>Mənim adım Rəşad it-project şirkətinin qurucusu və rəhbəriyəm, illərdir bizneslərin internetdə daha güclü görünməsi üçün web həllər hazırlayıram.
                     Mənim üçün sayt yaratmaq sadəcə “dizayn” deyil – sizin işinizin inkişafı üçün bir alətdir!</h1>
                 <p>Ehtiyacınızı dinləyirəm. Sizi, hədəflərinizi və müştərilərinizi anlayıram , Unikal dizayn yaradıram. Hazır şablonların kopyası yox, brendinizə uyğun görünüş , Texniki güvən verirəm. Mobil uyğunluq, yüksək sürət, SEO və təhlükəsizlik , Vaxtında təhvil. Layihələrimi vaxtında və keyfiyyətlə təhvil vermək prinsipimdir.</p>
                 <p class="mb-4">Mənim işim sizin üçün yalnız gözəl görünən bir sayt yaratmaq deyil, həm də satış gətirən və nəticə verən bir platforma qurmaqdır.</p>
@@ -198,9 +198,9 @@
                     <div class="team-img position-relative overflow-hidden">
                         <img class="img-fluid" src="../assets/img/photo_2025-08-09_02-17-22.jpg" alt="">
                         <div class="team-social">
-                            <a class="btn btn-square" href=""><i class="fab fa-facebook-f"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-twitter"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-square" href="https://www.facebook.com/love.technologi.2025"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square" href="https://www.linkedin.com/in/rəşad-həsənov-848502230"><i class="fab fa-linkedin"></i></a>
+                            <a class="btn btn-square" href="https://www.instagram.com/rashad_gasanov_dev"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                     <div class="bg-secondary text-center p-4">
@@ -214,14 +214,14 @@
                     <div class="team-img position-relative overflow-hidden">
                         <img class="img-fluid" src="../assets/img/photo_2025-08-09_02-17-16.jpg" alt="">
                         <div class="team-social">
-                            <a class="btn btn-square" href=""><i class="fab fa-facebook-f"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-twitter"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-square" href="https://www.facebook.com/love.technologi.2025"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square" href="https://www.linkedin.com/in/rəşad-həsənov-848502230"><i class="fab fa-linkedin"></i></a>
+                            <a class="btn btn-square" href="https://www.instagram.com/rashad_gasanov_dev"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                     <div class="bg-secondary text-center p-4">
                         <h5 class="text-uppercase">Rəşad Həsənov</h5>
-                        <span class="text-primary">İTProject CEO</span>
+                        <span class="text-primary">it-project CEO</span>
                     </div>
                 </div>
             </div>
@@ -230,9 +230,9 @@
                     <div class="team-img position-relative overflow-hidden">
                         <img class="img-fluid" src="../assets/img/photo_2025-08-09_02-41-32.jpg" alt="">
                         <div class="team-social">
-                            <a class="btn btn-square" href=""><i class="fab fa-facebook-f"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-twitter"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-square" href="https://www.facebook.com/love.technologi.2025"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square" href="https://www.linkedin.com/in/rəşad-həsənov-848502230"><i class="fab fa-linkedin"></i></a>
+                            <a class="btn btn-square" href="https://www.instagram.com/rashad_gasanov_dev"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                     <div class="bg-secondary text-center p-4">
@@ -246,9 +246,9 @@
                     <div class="team-img position-relative overflow-hidden">
                         <img class="img-fluid" src="../assets/img/photo_2025-08-09_03-01-50.jpg" alt="">
                         <div class="team-social">
-                            <a class="btn btn-square" href=""><i class="fab fa-facebook-f"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-twitter"></i></a>
-                            <a class="btn btn-square" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-square" href="https://www.facebook.com/love.technologi.2025"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square" href="https://www.linkedin.com/in/rəşad-həsənov-848502230"><i class="fab fa-linkedin"></i></a>
+                            <a class="btn btn-square" href="https://www.instagram.com/rashad_gasanov_dev"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                     <div class="bg-secondary text-center p-4">
@@ -310,57 +310,7 @@
 <!-- Working Hours End -->
 
 
-<!-- Testimonial Start -->
-<div class="container-xxl py-5">
-    <div class="container">
-        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-            <p class="d-inline-block bg-secondary text-primary py-1 px-4">Rəy</p>
-            <h1 class="text-uppercase">Müştərilərimizin verdiyi rəylər!</h1>
-        </div>
-        <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
-            <div class="testimonial-item text-center" data-dot="<img class='img-fluid' src='' alt=''>">
-                <h4 class="text-uppercase">Röyal Yusifli</h4>
-                <p class="text-primary">Texnologiya Startapının Sahibi</p>
-                <span class="fs-5">Royal Yusifli illərdir ki, proqram təminatı sahəsində fəaliyyət göstərirdi. 2022-ci ildə yeni bir startap qurdu və məhsulunu tanıtmaq üçün müasir, istifadəsi rahat və mobil uyğun bir sayt lazım idi.
-Bir neçə dizaynerlə danışsa da, istədiyi peşəkarlığı tapa bilmədi. Ta ki, bizim şirkətlə tanış olana qədər.
 
-Biz Royal üçün startapın ruhunu əks etdirən, minimalist, amma texnoloji görünüşə malik bir sayt hazırladıq. Layihə həm vaxtında, həm də gözlədiyindən daha yaxşı nəticə ilə təhvil verildi.
-
-Royal deyir:
-"Onlar mənim fikirlərimi dinlədilər, amma sadəcə icra etməklə kifayətlənmədilər — əlavə ideyalar verdilər. Bu saytda hər detal mənim brendimi əks etdirir."</span>
-            </div>
-            <div class="testimonial-item text-center" data-dot="<img class='img-fluid' src='' alt=''>">
-                <h4 class="text-uppercase">Araz Əhmədov</h4>
-                <p class="text-primary">E-Ticarət Sahibkarı</p>
-                <span class="fs-5"> Araz Əhmədov kiçik bir onlayn mağaza ilə işə başlamışdı. Satışlar zəif idi, çünki sayt yavaş yüklənirdi, mobil cihazlarda pis görünürdü və SEO optimizasiya yox idi.
-Bizimlə işləməyə başladıqdan sonra tamamilə yeni bir e-ticarət platforması quruldu:
-
-Yüksək sürətli yüklənmə
-
-Mobil uyğun dizayn
-
-Asan məhsul idarəetmə paneli
-
-SEO optimizasiya
-
-3 ay ərzində satışlar 40%-dən çox artdı.
-
-Araz deyir:
-"Sadəcə sayt hazırlamadılar, biznesimin gələcəyinə sərmayə qoydular. İndi müştərilərim məni rahatlıqla internetdə tapa bilir."</span>
-            </div>
-            <div class="testimonial-item text-center" data-dot="<img class='img-fluid' src='' alt=''>">
-                <h4 class="text-uppercase">Nuray Rəhmanova</h4>
-                <p class="text-primary">Rəssam və Dizayner</p>
-                <span class="fs-5">Nuray Rəhmanova illərdir rəsm və qrafik dizaynla məşğuldur. O, öz işlərini sərgiləmək və onlayn sifariş qəbul etmək üçün şəxsi portfolio saytına ehtiyac duyurdu.
-Biz ona zövqlü, rəng harmoniyası güclü, həmçinin sadə sifariş forması olan bir sayt hazırladıq.
-
-Nuray deyir:
-"Saytım mənim üçün bir vitrin kimidir. Burada işlərim gözəl təqdim olunur və müştərilərim birbaşa mənimlə əlaqə saxlaya bilir. Bu, mənim üçün böyük rahatlıqdır."</span>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- Testimonial End -->
 
 <!-- Spinner Start -->
 <div id="spinner" class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">

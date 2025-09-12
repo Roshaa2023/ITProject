@@ -5,9 +5,9 @@
 
                 <h1 style="background-color: black" class="text-white mb-4">Istədiyiniz sifariş üçün müraciyyət edin</h1>
 
-                <div style="background-color: black" class="card" style="border-radius: 15px;">
+                <div style="border-radius: 15px;background-color: black" class="card">
                     <form  action="" method="POST" enctype="multipart/form-data">
-                        <form class="card-body">
+                        <form class="card-body" enctype="multipart/form-data">
                             <div style="background-color: black" class="row align-items-center pt-4 pb-3">
                                 <div class="col-md-3 ps-5">
                                     <h6 style="color: red" class="mb-0">A.S.A</h6>

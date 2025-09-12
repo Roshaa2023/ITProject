@@ -1,7 +1,7 @@
 <!-- Navbar Start -->
 <nav class="navbar navbar-expand-lg bg-secondary navbar-dark sticky-top py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
     <a href="index.php" class="navbar-brand ms-4 ms-lg-0">
-        <h1 class="mb-0 text-primary text-uppercase"><img style="height: 50px;padding: 3px;color: red">ITProject</h1>
+        <h3 class="mb-0 text-primary text-uppercase"><img style="height: 40px">it-project</h3>
     </a>
     <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
         <span class="navbar-toggler-icon"></span>
@@ -14,10 +14,10 @@
             <div class="nav-item dropdown">
                 <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Səhifələr</a>
                 <div class="dropdown-menu m-0">
-                    <a href="price.html" class="dropdown-item">Qiymət Planı</a>
-                    <a href="team.php" class="dropdown-item">Bizim Heyət</a>
-                    <a href="open.php" class="dropdown-item">İş saatları</a>
-                    <a href="testimonial.php" class="dropdown-item">Şəhadətnamə</a>
+                    <a href="index.php?page=price" class="dropdown-item">Qiymət Planı</a>
+                    <a href="index.php?page=team" class="dropdown-item">Bizim Heyət</a>
+                    <a href="index.php?page=working_hours" class="dropdown-item">İş saatları</a>
+                    <a href="index.php?page=testimonial" class="dropdown-item">Şəhadətnamə</a>
                     <a href="404.php" class="dropdown-item">404 Page</a>
                 </div>
             </div>
